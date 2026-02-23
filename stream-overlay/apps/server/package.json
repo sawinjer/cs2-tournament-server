@@ -1,0 +1,16 @@
+{
+  "name": "server",
+  "version": "1.0.50",
+  "scripts": {
+    "dev": "bun run --watch --env-file=../../.env src/index.ts"
+  },
+  "dependencies": {
+    "elysia": "latest",
+    "zod": "^4.3.5",
+    "@repo/schema": "workspace:*"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "module": "src/index.js"
+}
